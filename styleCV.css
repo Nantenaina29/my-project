@@ -1,0 +1,275 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', sans-serif;
+}
+
+body {
+    background: #283e5b;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+    background-color: #4b79a1;
+    color: white;
+    transition: background-color 0.5s ease;
+    flex-wrap: wrap;
+}
+
+header:hover {
+    background-color: #19355a;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header-info h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+.header-info p {
+    margin: 2px 0 0 0;
+    font-size: 0.9em;
+}
+
+/* ===== PROFILE ===== */
+.profile-pic {
+    width: 5cm;
+    height: 6cm;
+    max-width: 80px;
+    max-height: 80px;
+    border-radius: 50%;
+    background-image: url('images/adari.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 2px solid white;
+}
+
+.profile-circle {
+    width: 3cm;
+    height: 4cm;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 10px auto;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #f5f5f5;
+    padding: 15px 0;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s;
+}
+
+/* ===== CONTENEUR PRINCIPAL ===== */
+.cv-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 2rem auto;
+    gap: 2rem;
+    padding: 0 1rem;
+}
+
+/* ===== COLONNE GAUCHE ===== */
+.cv-left {
+    flex: 1;
+    background-color: #001f3f;
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cv-left h2 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    color: #ffdd57;
+}
+
+.cv-left ul {
+    list-style: none;
+    margin-top: 0.5rem;
+}
+
+.cv-left li {
+    margin: 0.5rem 0;
+    display: flex;
+    align-items: center;
+}
+
+.cv-left i {
+    margin-right: 0.5rem;
+    color: #ffdd57;
+}
+
+/* ===== BARRES DE LANGUE ===== */
+.lang-bar {
+    height: 10px;
+    background: #3498db;
+    margin: 0.3rem 0 0.8rem 0;
+    border-radius: 5px;
+    transition: width 0.5s ease;
+}
+
+/* ===== COLONNE DROITE ===== */
+.cv-right {
+    flex: 2;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cv-right h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.cv-right h3 {
+    margin-top: 1rem;
+    color: #091950;
+}
+
+.cv-right ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.cv-right p {
+    margin-bottom: 1rem;
+}
+
+/* ===== BOUTON EXPORT PDF ===== */
+.export-btn {
+    background-color: white;
+    color: #06355f;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* ===== CONTAINER GLOBAL ===== */
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablette (900px latsaka) */
+@media screen and (max-width: 900px) {
+    .cv-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .cv-left, .cv-right {
+        flex: unset;
+        width: 100%;
+        margin-bottom: 1.5rem;
+        padding: 1.2rem;
+    }
+    .profile-circle {
+        width: 100px;
+        height: 100px;
+    }
+    .header-info h1 {
+        font-size: 1.5em;
+    }
+    .header-info p {
+        font-size: 0.85em;
+    }
+    .export-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+/* Mobile (600px latsaka) */
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 15px 10px;
+    }
+    .header-left {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .cv-left h2, .cv-right h2 {
+        font-size: 1.2em;
+        text-align: center;
+    }
+    .cv-right h3 {
+        font-size: 1em;
+    }
+    .lang-bar {
+        height: 8px;
+    }
+}
+
+/* Mobile petit (480px latsaka) */
+@media screen and (max-width: 480px) {
+    .profile-circle {
+        width: 80px;
+        height: 80px;
+    }
+    .header-info h1 {
+        font-size: 1.2em;
+    }
+    .header-info p {
+        font-size: 0.8em;
+    }
+    .cv-left, .cv-right {
+        padding: 1rem;
+    }
+    .cv-right p, .cv-left p, .cv-left li {
+        font-size: 0.85em;
+    }
+    .export-btn {
+        font-size: 0.85em;
+        padding: 8px 15px;
+    }
+}

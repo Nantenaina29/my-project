@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header>
+            <div class="header-left">
+                <div class="profile-pic"></div> 
+                <h1>Elysé RANDRIANANTENAINA</h1>
+            </div>
+            <p>Développeur Web et Créateur d'application logiciel.</p>
+        </header>
+
+    <nav>
+        <a href="about.html">À propos</a>
+        <a href="projet.html">Projets</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Bienvenue sur mon portfolio</h2>
+        <p>Découvrez mes projets, mon CV et comment me contacter.</p>
+    </section>
+    <script>
+        const hero = document.querySelector('.hero');
+        const images = ['images/paris.jpg', 'images/france.jpg', 'images/plage.jpg'];
+        let i = 0;
+        
+        setInterval(() => {
+            i = (i + 1) % images.length;
+            hero.style.backgroundImage = `url(${images[i]})`;
+        }, 5000); // 5 secondes par image
+        </script>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Elysé RANDRIANANTENAINA</title>
+  <link rel="stylesheet" href="styleCV.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="header-left">
+      <div class="profile-pic"></div>
+      <div class="header-info">
+        <h1>Elysé RANDRIANANTENAINA</h1>
+        <p>Développeur Web et Créateur d'application logiciel</p>
+      </div>
+    </div>
+
+    <!-- Bouton Export PDF -->
+    <button class="export-btn" onclick="window.print()">
+        <i class="fas fa-file-pdf"></i> Exporter en PDF
+      </button>
+      
+  </header>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="main-nav">
+    <a href="index.html">Accueil</a>
+    <a href="about.html">À propos</a>
+    <a href="projet.html">Projets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- ===== CONTENU PRINCIPAL ===== -->
+  <main class="cv-container">
+    
+    <!-- Colonne gauche -->
+    <aside class="cv-left">
+        <div class="profile-circle">
+            <img src="images/adari.jpg" alt="Profil">
+        </div>
+      <section>
+        <h2>Profil</h2>
+        <p>Déterminé, sérieux, autonome et conscient du travail qui m'attend, je suis prêt à apprendre et à contribuer à des projets concrets.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li><i class="fas fa-map-marker-alt"></i> Isada - Fianarantsoa</li>
+          <li><i class="fas fa-envelope"></i> elyserandria@gmail.com</li>
+          <li><i class="fas fa-phone"></i> +261 38 44 218 15</li>
+        
+        </ul>
+      </section>
+
+      <section>
+        <h2>Langues</h2>
+        <p>Anglais</p>
+        <div class="lang-bar" style="width:50%"></div>
+        <p>Français</p>
+        <div class="lang-bar" style="width:70%"></div>
+        <p>Malagasy</p>
+        <div class="lang-bar" style="width:100%"></div>
+      </section>
+
+      <section>
+        <h2>Intérêts</h2>
+        <p><i class="fas fa-futbol"></i> Football, vélo</p>
+        <p><i class="fas fa-plane"></i> Voyages culturels</p>
+      </section>
+    </aside>
+
+    <!-- Colonne droite -->
+    <section class="cv-right">
+        <div class="formation-header">
+            <div class="profile-pic-small"></div>
+            <h3 class="body-name-small">RANDRIANANTENAINA Elysé</h3>
+        </div>
+      <section>
+        <h2>Formation</h2>
+        <p>2025 - Deuxième année de Licence d'informatique Générale à l'École Nationale d'Informatique, Université de Fianarantsoa</p>
+        <p>2024 - Première année de Licence d'informatique Générale à l'École Nationale d'Informatique</p>
+        <p>2023 - Baccalauréat scientifique au Lycée Saint Louis de Gonzague Mahasoabe</p>
+        <p>2020 - BEPC au Collège Saint Louis de Gonzague Mahasoabe</p>
+      </section>
+
+      <section>
+        <h2>Expérience</h2> 
+        <h3>Chargé de projet</h3>
+        <ul>
+          <li>Réalisation de gestion de paiement de JIRAMA en PHP</li>
+          <li>Gestion de vente en React/JS</li>
+          <li>Gestion de vente de voiture en JAVA</li>
+          <li>Gestion de reservation de spectacle en C#</li>
+
+        </ul>
+        <h3>Compétition</h3>
+        <ul>
+          <li>Développement d'application web "Devhunt" à l'École Nationale d'Informatique en 2025</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Compétences</h2>
+        <h3>Logiciels maîtrisés</h3>
+        <p>Langages : React/JS, JAVA, HTML/CSS et PHP</p>
+        <p>Base de données : MySQL, PostgreSQL</p>
+
+        <h3>Compétences personnelles</h3>
+        <ul>
+          <li>Capacité d’organisation et création de logiciel  </li>
+          <li>Gestion du temps, gestion de projet</li>
+          <li>Travail en équipe</li>
+
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <!-- Script pour export PDF -->
+  <script>
+    function exportPDF() {
+
+        window.print();
+    }
+    </script>
+</body>
+</html>
