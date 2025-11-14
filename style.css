@@ -337,3 +337,36 @@ section p {
     .contact-list li { font-size: 0.95em; }
     .contact-section { padding: 30px 10px; }
 }
+
+/* ===== PRINT / EXPORT PDF ===== */
+@media print {
+    /* Afeno ny header, nav, profil, hero */
+    header,
+    nav,
+    .profile-pic,
+    .hero {
+        display: none !important;
+    }
+
+    /* Atiny amban'ny nav fotsiny no haseho */
+    section,
+    .portfolio-grid,
+    .portfolio-item,
+    .contact-section {
+        display: block !important;
+        width: 100% !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+        background: white !important;
+        color: black !important;
+    }
+
+    body {
+        background: white !important;
+        color: black !important;
+        margin: 0;
+        padding: 0;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
